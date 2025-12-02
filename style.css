@@ -1,0 +1,14 @@
+.contenedor>p {
+  color: red;
+  font-size: 18px;
+}
+
+h2+p {
+  color: blue;
+  font-weight: bold;
+}
+
+h2~span {
+  color: green;
+  text-decoration: underline;
+}
